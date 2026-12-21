@@ -4,8 +4,8 @@
 
 ## 使った環境
 
-- 使った環境：open-quri（手元のパソコン / Codespaces） / Quri（quri.omnicamp.us）
-- 使ったモデル（open-quri のとき。トレースの `[versions]` の `model=`）：
+- 使った環境：open-quri（手元のパソコン / Codespaces） 
+- 使ったモデル（open-quri のとき。トレースの `[versions]` の `model=`）：gpt-5.6-luna
 
 ## 質問と判定
 
@@ -13,7 +13,7 @@
 
 | # | 質問 | 判定（○・△・×） | 一言メモ |
 |---|---|---|---|
-| 1 | | | |
+| 1 |  Attention機構とは何ですか？| △|第二回講義資料の自己注意のチャンクを引用。keyword 検索には無関係なチャンク（第1回の API キー、第8回の Actions）も混ざった| |
 | 2 | | | |
 | 3 | | | |
 
